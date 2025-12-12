@@ -1,0 +1,2 @@
+- task 3 c4 container scheme fixes
+- task 3.1 with minikube
